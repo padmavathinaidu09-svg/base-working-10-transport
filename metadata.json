@@ -1,0 +1,9 @@
+{
+  "name": "Transport Manager Pro",
+  "description": "A comprehensive application to manage loads, customers, drivers, and trucks for a transport business. Track expenses and customer balances with ease.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
